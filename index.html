@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Clothify Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <style>
+      body {
+        background: #f4f6f9;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      /* Section Titles */
+
+      .section-title {
+        font-weight: 700;
+        border-left: 6px solid #000;
+        padding-left: 10px;
+        margin-bottom: 25px;
+      }
+
+      /* Cards */
+
+      .card {
+        border: none;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Same Image Size */
+
+      .card img {
+        height: 250px;
+        object-fit: cover;
+      }
+
+      /* Price Style */
+
+      .price {
+        color: #28a745;
+        font-weight: bold;
+        font-size: 18px;
+      }
+
+      /* Button Style */
+
+      .btn-cart {
+        border-radius: 20px;
+        padding: 5px 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+          <i class="bi bi-cart4 pe-2"></i>Clothify
+        </a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Men</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Women</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Kids</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <div class="bg-light py-5 text-center">
+      <h1 class="fw-bold">Fashion for Everyone</h1>
+      <p class="text-muted">Trending styles • Best prices • New arrivals</p>
+      <button class="btn btn-dark px-4">Explore Collection</button>
+    </div>
+
+    <div class="container my-5">
+      <h3 class="section-title">Men Collection</h3>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="m.webp" class="card-img-top" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Men T-Shirt</h6>
+              <p class="price">₹599</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="m2.webp" class="card-img-top" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Casual Shirt</h6>
+              <p class="price">₹899</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="m3.jpg" class="card-img-top" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Denim Jeans</h6>
+              <p class="price">₹1299</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="m4.jpg" class="card-img-top" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Hoodie</h6>
+              <p class="price">₹1499</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-5">
+      <h3 class="section-title">Women Collection</h3>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="w.png" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Women Dress</h6>
+              <p class="price">₹1999</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="w2.jpg" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Top</h6>
+              <p class="price">₹699</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="w3.webp" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Skirt</h6>
+              <p class="price">₹899</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="w4.webp" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Kurti</h6>
+              <p class="price">₹1099</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container my-5">
+      <h3 class="section-title">Kids Collection</h3>
+
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="k.webp" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Kids T-Shirt</h6>
+              <p class="price">₹399</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="k2.jpg" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Kids Shorts</h6>
+              <p class="price">₹349</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="k3.jpg" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Kids Dress</h6>
+              <p class="price">₹699</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <div class="card h-100">
+            <img src="k4.jpg" />
+            <div class="card-body text-center">
+              <h6 class="fw-bold">Kids Jacket</h6>
+              <p class="price">₹899</p>
+              <button class="btn btn-outline-dark btn-sm btn-cart">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+
+    <footer class="bg-dark text-white text-center py-3">
+      © 2026 Clothify Store | Fashion Redefined
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
